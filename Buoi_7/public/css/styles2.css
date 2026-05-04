@@ -1,0 +1,171 @@
+/* ===== NAVBAR TỔNG THỂ ===== */
+.navbar {
+    background-color: #051c24 !important; /* Xanh đen đậm */
+    min-height: 80px;
+    padding: 0 !important;
+}
+
+/* Khống chế Icon Menu - ĐỂ KHÔNG BỊ TO NHƯ HÌNH BẠN GỬI */
+.icon-menu {
+    width: 22px !important;  /* Ép chiều rộng */
+    height: 22px !important; /* Ép chiều cao */
+    object-fit: contain;
+    margin-bottom: 5px;      /* Khoảng cách dưới icon khi ở Desktop */
+    transition: 0.3s;
+    /* Nhuộm màu xanh lá cây mặc định cho icon PNG */
+    filter: invert(68%) sepia(14%) saturate(1295%) hue-rotate(46deg) brightness(95%) contrast(86%);
+}
+
+/* Các mục Menu */
+.navbar-nav .nav-item {
+    height: 80px; /* Bằng chiều cao Nav để khối màu xanh phủ kín */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: #7fb24d !important; /* Chữ xanh lá cây */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px !important;
+    font-weight: 500;
+}
+
+/* ===== TRẠNG THÁI ACTIVE (Trang hiện tại) ===== */
+/* 1. Background xanh lá duy nhất quanh Home, chữ trắng */
+.navbar-nav .nav-link.active {
+    background-color: #7fb24d !important; 
+    color: #ffffff !important;
+}
+
+/* 2. Icon chuyển sang màu trắng khi active */
+.navbar-nav .nav-link.active .icon-menu {
+    filter: brightness(0) invert(1) !important;
+}
+
+/* ===== GIAO DIỆN MOBILE (Dưới 992px) ===== */
+@media (max-width: 991.98px) {
+    .navbar {
+        height: auto;
+    }
+    .navbar-collapse {
+        background-color: #051c24;
+        padding: 10px 0;
+    }
+    .navbar-nav .nav-item {
+        height: auto;
+        width: 100%;
+    }
+    .navbar-nav .nav-link {
+        flex-direction: row; /* Mobile: Icon nằm ngang chữ cho đẹp */
+        justify-content: flex-start;
+        padding: 15px 25px !important;
+    }
+    .icon-menu {
+        margin-bottom: 0;
+        margin-right: 15px;
+    }
+    /* Bo góc mục Active trên Mobile cho xịn */
+    .navbar-nav .nav-link.active {
+        margin: 5px 15px;
+        border-radius: 8px;
+    }
+}
+
+/* ===== HERO ===== */
+.hero img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(80%);
+}
+
+/* Container cho các ô */
+.box {
+    text-align: left;
+    padding: 0; /* Để background bao phủ toàn bộ phần trên */
+    background-color: #e0e0e0; /* Màu xám nhạt cho ô 02 và 04 */
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+/* Phần phía trên chứa số và tiêu đề */
+.box h2, .box h5 {
+    padding: 20px 20px 5px 20px;
+    margin: 0;
+}
+
+.box h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: right;
+    color: #fff;
+}
+
+.box h5 {
+    color: #7fb453; /* Màu xanh lá của chữ Fugiat Quo */
+    font-weight: bold;
+}
+
+/* Nội dung văn bản */
+.box p {
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    color: #666;
+    background-color: #fff; /* Nền trắng cho phần chữ mô tả */
+    margin: 0;
+}
+
+/* Các ô Active (Ô 01 và 03 có màu xanh đen) */
+.box.active {
+    background-color: #08212e; 
+}
+
+/* Nút Learn More */
+.box .btn {
+    background-color: #8cb85c;
+    color: white;
+    border-radius: 0;
+    padding: 10px;
+    border: none;
+    font-weight: 500;
+}
+
+.box .btn:hover {
+    background-color: #79a34d;
+    color: white;
+}
+
+/* ===== CTA ===== */
+.cta {
+    background: url('../images2/8.jpg') center/cover no-repeat;
+    height: 150px;
+}
+
+.cta h2 {
+    color: #000;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+    background: #082c33;
+    color: #ccc;
+}
+
+footer h5 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+footer .border-bottom {
+    border-color: rgba(255,255,255,0.2) !important;
+}
+
+footer .copyright {
+    background: #7fb24d;
+    color: #fff;
+}

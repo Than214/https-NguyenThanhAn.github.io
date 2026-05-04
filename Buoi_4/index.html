@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="public/css/slyles.css">
+</head>
+
+<body>
+    <header class="top-bar">
+        <div class="cart-box">
+            <span>$0.00 (0)</span>
+            <img src="public/images/cart-shopping-solid.png" width="18" class="cart-icon">
+        </div>
+    </header>
+
+    <div class="logo-section">
+        <h1>LUXURY WATCHES</h1>
+    </div>
+
+    <nav class="main-menu">
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="product-container">
+        <div class="product-images">
+            <div class="main-img">
+                <img src="public/images/s-1.jpg" alt="Casio Watch">
+            </div>
+            <div class="thumb-list">
+                <img src="public/images/s-1.jpg" class="thumb">
+                <img src="public/images/s-2.jpg" class="thumb">
+                <img src="public/images/s-3.jpg" class="thumb">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h2 class="product-title">Casio Digital World Time Stopwatch 100m Water Resistant Watch</h2>
+            <p class="product-price">$ 95.00</p>
+
+            <p class="product-description">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut
+                laoreet dolore magna aliquam erat volutpat.
+            </p>
+
+            <div class="product-meta">
+                <p><strong>TAG:</strong> Women</p>
+                <p><strong>SKU:</strong> CK09</p>
+            </div>
+
+            <button class="add-to-cart">ADD TO CART</button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut
+                    laoreet dolore magna aliquam erat volutpat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut
+                    laoreet dolore magna aliquam erat volutpat.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">My Credit slips</a></li>
+                    <li><a href="#">My Merchandise returns</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Store Information</h3>
+                <p>The company name,<br>
+                    Lorem ipsum dolor,<br>
+                    Glasglow Dr 40 Fe 72.<br>
+                    contact@example.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2015 Thiết kế web | Nguyễn Thanh An - 24211TT1443</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menuList = document.querySelector('.main-menu ul');
+
+        menuToggle.addEventListener('click', () => {
+            menuList.classList.toggle('show');
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: white;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav a.active {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+/* ===== BACKGROUND ===== */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1535223289827-42f1e9919769') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* ===== HOME TEXT ===== */
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: 1px solid #00d4ff;
+    color: #00d4ff;
+    background: transparent;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* ===== REGISTER FORM ===== */
+.form-container {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    width: 600px;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.register-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #00cba9;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    font-size: 14px;
+    opacity: 0.8;
+}

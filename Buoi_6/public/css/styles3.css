@@ -1,0 +1,144 @@
+/* --- 1. BIẾN GLOBAL (Dễ quản lý màu sắc) --- */
+:root {
+    --primary-orange: #ff8000;
+    --dark-green: #2e8b57;
+    --light-gray: #ddd;
+    --text-muted: #555;
+}
+
+/* --- 2. CLASS DÙNG CHUNG --- */
+.bg-orange {
+    background-color: var(--primary-orange) !important;
+}
+
+.text-orange {
+    color: var(--primary-orange) !important;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* --- 3. NAVBAR --- */
+.navbar {
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.navbar-nav .nav-item {
+    min-width: 90px;
+    transition: all 0.3s;
+}
+
+.navbar-nav .nav-link {
+    padding: 10px 0 !important;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.nav-link img {
+    width: 25px;
+    display: block;
+    margin: 0 auto 2px;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* --- 4. HERO SECTION --- */
+.hero-section {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.text-box {
+    border-radius: 100px; /* Bo góc bầu dục */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.text-box h2 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.hero-section img {
+    max-height: 450px;
+    object-fit: contain;
+}
+
+/* --- 5. ABOUT & NEWS SECTION --- */
+.about-title {
+    position: relative;
+}
+
+.title-line {
+    border: 0;
+    border-top: 2px solid var(--primary-orange);
+    opacity: 1;
+    margin-top: -5px;
+}
+
+.about-image-wrapper {
+    border: 1px solid var(--light-gray) !important;
+    background-color: #fff;
+    padding: 8px;
+}
+
+.about-content h4 {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.small {
+    font-size: 0.85rem;
+}
+
+/* Box ngày tháng trong News */
+.date-box {
+    background-color: rgba(108, 117, 125, 0.3); /* Dùng rgba thay cho opacity để ko mờ chữ */
+}
+
+/* --- 6. MOBILE RESPONSIVE (Code cho điện thoại) --- */
+
+/* Màn hình nhỏ hơn 992px (Máy tính bảng & Điện thoại) */
+@media (max-width: 991.98px) {
+    .navbar-nav .nav-item {
+        min-width: 100%;
+        text-align: left;
+        padding: 5px 20px !important;
+    }
+    
+    .nav-link img {
+        display: inline-block; /* Để icon nằm ngang với chữ trên mobile cho gọn */
+        margin-right: 10px;
+        margin-bottom: 0;
+    }
+
+    .text-box {
+        border-radius: 20px; /* Trên mobile bo góc ít lại để tối ưu không gian */
+        padding: 30px !important;
+    }
+}
+
+/* Màn hình nhỏ hơn 576px (Điện thoại nhỏ) */
+@media (max-width: 575.98px) {
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section img {
+        max-height: 300px;
+        margin-top: 20px;
+    }
+
+    .about-title h2 {
+        font-size: 1.5rem;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}

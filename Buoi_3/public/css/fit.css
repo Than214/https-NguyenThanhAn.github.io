@@ -1,0 +1,139 @@
+/* --- 1. Reset chung cho toàn trang --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif; /* Dùng phông Arial cho giống mẫu */
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6; /* RẤT QUAN TRỌNG: Không được dùng 0.5 */
+}
+
+/* Khung dùng chung để gom nội dung vào giữa màn hình (Wrapper) */
+.content-wrapper {
+    max-width: 1140px; /* Độ rộng chuẩn của Bootstrap, khớp với mẫu */
+    margin: 0 auto;    /* Căn giữa toàn bộ khối */
+    padding: 0 15px;   /* Tránh nội dung dính sát lề khi thu nhỏ */
+}
+
+/* --- 2. CSS cho Thanh Menu (Header) --- */
+.header-bg {
+    background-color: #343a40; /* Màu xám đậm */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0; /* Khoảng cách trên dưới vừa phải */
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin-left: 15px; /* Khoảng cách giữa các mục menu */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #a5a9ac; /* Màu chữ menu hơi xám */
+    font-size: 14px;
+}
+
+/* Mục Home đang được chọn */
+.menu a.active {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* --- 3. CSS cho Phần Banner (Jumbotron) --- */
+.banner {
+    background-color: #003371; /* Màu xanh đậm (màu FIT-TDC) */
+    color: #ffffff;
+    padding: 60px 0; /* Khoảng cách trên dưới rộng để tạo điểm nhấn */
+}
+
+.banner h1 {
+    font-size: 3rem; /* Chữ "Welcome" rất to */
+    margin: 0 0 10px 0;
+    font-weight: normal;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* --- 4. CSS cho Phần Nội dung chính (Grid) --- */
+.main-content {
+    padding-top: 50px; /* Khoảng cách phía trên */
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Tỉ lệ 2:1 */
+    gap: 30px; /* Khoảng cách giữa 2 cột */
+}
+
+/* Tiêu đề chung (H2) */
+.about-section h2, .contact-section h2 {
+    font-size: 1.6rem;
+    margin: 0 0 15px 0;
+}
+
+/* CSS cho Nút Read more */
+.btn-readmore {
+    display: inline-block;
+    background-color: #007bff; /* Màu xanh dương của nút */
+    color: #ffffff;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 4px; /* Bo góc nhẹ */
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* CSS cho cột Find Us */
+.divider {
+    border: 0;
+    border-top: 1px solid #eeeeee; /* Đường kẻ rất mảnh */
+    margin: -10px 0 20px 0;
+}
+
+.address p, .contact-info p {
+    margin: 0 0 10px 0;
+}
+
+.contact-info a {
+    text-decoration: none;
+    color: #007bff; /* Màu link email */
+}
+
+/* --- 5. CSS cho Phần Footer --- */
+footer {
+    background-color: #343a40; /* Cùng màu với header */
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0; /* Khoảng cách rộng */
+    margin-top: 60px; /* Đẩy footer xuống dưới */
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.container {
+  max-width: 1140px; /* Độ rộng chuẩn của khung nội dung */
+  margin: 0 auto;    /* Căn giữa toàn bộ khối này */
+  padding: 0 15px;   /* Khoảng cách đệm để chữ không chạm mép khi thu nhỏ */
+}

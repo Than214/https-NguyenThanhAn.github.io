@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    table {
+        width: 100%;
+        max-width: 1000px;
+        border-collapse: collapse;
+        margin-top: 20px;
+        text-align: center;
+        /* Căn giữa chữ cho đẹp */
+    }
+
+    table,
+    th,
+    td {
+        border: 1px solid black;
+        padding: 10px;
+    }
+
+    th {
+        background-color: #eee;
+    }
+
+    .highlight {
+        font-weight: bold;
+        background-color: #f9f9f9;
+    }
+</style>
+
+<body>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="info.html">info</a></li>
+        <li><a href="register.html">register</a></li>
+    </ul>
+    <h1>Đây là trang info</h1>
+    <br>
+    <table style="width: 100%;">
+        <tr>
+            <th><Strong>Thứ</Strong></th>
+            <th><Strong>Môn học</Strong></th>
+            <th><Strong>Giảng viên</Strong></th>
+            <th><Strong>Ghi chú</Strong></th>
+        </tr>
+        <tr>
+            <td rowspan="2">Thứ 2</td>
+            <td>Lập trình web</td>
+            <td>Nguyễn Văn A</td>
+            <td>Trực tuyến</td>
+        </tr>
+        <tr>
+            <td>Cấu trức dữ liệu</td>
+            <td>TRần Thị B</td>
+            <td>Trực tuyến</td>
+        </tr>
+        <tr>
+            <td>Thứ 3</td>
+            <td>Tiếng Anh</td>
+            <td>Lê Văn C</td>
+            <td>Tại lớp</td>
+        </tr>
+
+        <tr>
+            <td>
+                <h3 colspan="4" class="highlight">
+                    <Strong>NGHỈ TRƯA</Strong>
+                </h3>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Thứ 4</td>
+            <td>Kỹ năng phần mềm</td>
+            <td>Phạm Văn D</td>
+            <td>(Gộp 2 hàng)</td>
+        </tr>
+        <tr>
+            <td>Thứ 5</td>
+            <td>Đồ họa máy tính</td>
+            <td>Hoàng Văn E</td>
+            <td>(Gộp trên)</td>
+        </tr>
+        <tr>
+            <td>
+                <h3 colspan="5" class="highlight" id="tong-mon"><Strong>Tổng môn</Strong></h3>
+            </td>
+            <td>
+                <h3 id="tong-mon">0</h3>
+            </td>
+        </tr>
+    </table>
+
+    <script>
+        // Hàm đếm số môn học
+        function tinhTongMon() {
+            // Lấy tất cả các hàng trong bảng
+            const rows = document.querySelectorAll("table tr");
+            let count = 0;
+
+            rows.forEach((row, index) => {
+                // Bỏ qua dòng tiêu đề (index 0) và các dòng chứa "NGHỈ TRƯA", "Tổng"
+                const text = row.innerText.toUpperCase();
+                if (index > 0 && !text.includes("NGHỈ TRƯA") && !text.includes("TỔNG")) {
+                    count++;
+                }
+            });
+
+            // Hiển thị kết quả
+            document.getElementById("tong-mon").innerText = count;
+        }
+
+        // Chạy hàm khi trang web tải xong
+        window.onload = tinhTongMon;
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    table {
+        border-spacing: 10px;
+    }
+
+    /* Tạo khoảng cách giữa các ô */
+    td {
+        vertical-align: middle;
+    }
+</style>
+
+<body>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="info.html">info</a></li>
+        <li><a href="register.html">register</a></li>
+    </ul>
+    <h1>Đây là trang register</h1>
+    <table>
+        <form action="" method="post">
+            <tr>
+                <td>Usermane</td>
+                <td> <input type="text" name="Usermane" id=""> </td>
+            </tr>
+            <tr>
+                <td>Password </td>
+                <td><input type="password" name="password" id=""> </td>
+            </tr>
+            <tr>
+                <td>Email </td>
+                <td><input type="password" name="password" id=""> </td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td colspan="2">
+                    <input type="radio" name="Gender" id="">
+                    <label for="male">Male (Nam)</label>
+
+                    <input type="radio" name="Gender" id="">
+                    <label for="female">Female (Nữ)</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Birthday </td>
+                <td><input type="date" name="Birthday" id=""> </td>
+            </tr>
+            <tr>
+                <td>City</td>
+                <td>
+                    <select name="city" id="city">
+                        <option value="">-- Chọn thành phố --</option>
+                        <option value="hanoi">Hà Nội</option>
+                        <option value="hcm">TP. Hồ Chí Minh</option>
+                        <option value="danang">Đà Nẵng</option>
+                        <option value="cantho">Cần Thơ</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="submit" name="submit" id=""> </td>
+                <td><input type="reset" name="reset" id=""> </td>
+            </tr>
+
+
+            <!--Chua hoc -->
+            <div id="result" style="margin-top: 20px; padding: 15px; border: 1px solid #ccc; display: none; background-color: #f9f9f9;">
+                <h2>Thông tin đã đăng ký:</h2>
+                <p id="res-username"></p>
+                <p id="res-email"></p>
+                <p id="res-gender"></p>
+                <p id="res-birthday"></p>
+                <p id="res-city"></p>
+            </div>
+        
+            <script>
+                // Lấy form
+                const form = document.querySelector('form');
+                
+                // Lắng nghe sự kiện submit
+                form.addEventListener('submit', function(event) {
+                    // Ngăn form gửi đi (để không bị load lại trang)
+                    event.preventDefault();
+        
+                    // Lấy dữ liệu từ các ô nhập
+                    const formData = new FormData(form);
+                    
+                    // Hiển thị vùng kết quả
+                    const resultDiv = document.getElementById('result');
+                    resultDiv.style.display = 'block';
+        
+                    // Điền dữ liệu vào các thẻ <p>
+                    document.getElementById('res-username').innerText = "Tên đăng nhập: " + formData.get('Usermane');
+                    document.getElementById('res-email').innerText = "Email: " + formData.get('password'); // Lưu ý: name trong code bạn đang để password cho ô email
+                    
+                    // Xử lý radio button cho Gender
+                    const gender = formData.get('Gender');
+                    document.getElementById('res-gender').innerText = "Giới tính: " + (gender ? gender : "Chưa chọn");
+                    
+                    document.getElementById('res-birthday').innerText = "Ngày sinh: " + formData.get('Birthday');
+                    document.getElementById('res-city').innerText = "Thành phố: " + formData.get('city');
+        
+                    alert("Đăng ký thành công!");
+                });
+            </script>
+        </form>
+    </table>
+</body>
+
+</html>

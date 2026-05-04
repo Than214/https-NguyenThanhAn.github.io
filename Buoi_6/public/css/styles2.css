@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(to right, #1c1c1c, #2b2b2b);
+    min-height: 350px;
+}
+
+/* Product cards */
+.products .card {
+    border: none;
+    background: #f8f8f8;
+}
+
+.products img {
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Navbar highlight */
+.navbar .nav-link.active {
+    color: orange !important;
+}
+
+/* Logo */
+.top-logo {
+    background: linear-gradient(to right, #1c1c1c, #2b2b2b);
+}
+
+.logo-img {
+    height: 50px;
+}
+
+/* Menu */
+.menu-bar {
+    background-color: #ff5a1f;
+    padding: 10px 0;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link.active {
+    border-bottom: 2px solid white;
+}
+
+/* Cart */
+.cart {
+    position: absolute;
+    right: 20px;
+}
+
+/* --- Tinh chỉnh hình ảnh cho Mobile --- */
+@media (max-width: 768px) {
+    /* 1. Hình ảnh banner chính (giày xanh) */
+    .container-fluid .img-fluid {
+        max-width: 250px !important; /* Thu nhỏ giày lại để không bị quá to */
+        height: auto;
+        margin-top: 10px;
+    }
+
+    /* 2. Khoảng cách chữ bên dưới hình */
+    h2.fw-bold {
+        font-size: 1.5rem; /* Cho tiêu đề nhỏ lại một chút trên điện thoại */
+        margin-top: 15px;
+    }
+
+    /* 3. Hình ảnh sản phẩm trong Card */
+    .card-img-top {
+        max-width: 180px; /* Thu nhỏ các đôi giày bên dưới */
+        margin: 0 auto;
+    }
+
+    /* 4. Chỉnh lại lề cho container để không bị dính sát */
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+.navbar-toggler {
+    border-color: white;
+}
+/* Tinh chỉnh cho chế độ Mobile */
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding-top: 10px;
+    }
+    
+    .nav-item {
+        margin-bottom: 5px; /* Khoảng cách giữa các mục menu khi xổ xuống */
+    }
+
+    .navbar-nav .nav-link {
+        display: block;     /* Để nền đen dài hết chiều rộng menu trên mobile */
+        width: 100%;
+    }
+}

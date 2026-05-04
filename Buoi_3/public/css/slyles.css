@@ -1,0 +1,28 @@
+ footer,
+ header {
+     background-color: aquamarine;
+ }
+
+ .main p {
+     color: blueviolet;
+ }
+
+ .sidebar>p {
+     background-color: deeppink;
+ }
+
+ nav>ul>li>a:link {
+     color: #fdfbfb;
+ }
+
+ nav>ul>li>a:visited {
+     color: blue;
+ }
+
+ nav>ul>li>a:hover {
+     font-style: italic;
+ }
+
+ nav>ul>li>a:active {
+     font-weight: bold;
+ }

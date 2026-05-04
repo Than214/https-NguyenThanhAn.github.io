@@ -1,0 +1,146 @@
+body {
+    background: #f5f5f5;
+}
+
+.card {
+    border: 1px solid #ddd;
+}
+
+.card button {
+    background: #ddd;
+    border: none;
+}
+
+h2 {
+    letter-spacing: 2px;
+}
+
+.logo-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Đảm bảo hình ảnh sản phẩm trong card luôn cân đối */
+.card-img-top {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+}
+
+/* Tùy chỉnh nút Add to cart cho giống ảnh mẫu */
+.btn-secondary {
+    background-color: #999 !important;
+    border: none;
+    border-radius: 0; /* Bỏ bo góc */
+    font-size: 0.8rem;
+}
+
+/* Hiệu ứng khi hover vào mũi tên */
+.footer-icon:hover {
+    opacity: 0.8;
+}
+
+/* Thiết lập chung cho các mục menu */
+.navbar-nav .nav-link {
+    color: #666;             /* Màu chữ mặc định xám */
+    padding: 8px 20px;       /* Tạo độ rộng cho cái nền đen */
+    transition: all 0.2s;    /* Hiệu ứng mượt mà */
+    font-weight: 500;
+    text-align: center;      /* Căn giữa chữ */
+}
+
+/* Khi mục được nhấn (active) hoặc rê chuột qua (hover) */
+.navbar-nav .nav-link.active, 
+.navbar-nav .nav-link:hover {
+    background-color: #000 !important; /* Nền đen */
+    color: #fff !important;           /* Chữ trắng */
+    border-radius: 0;                 /* Vuông vức theo style Nike */
+}
+
+/* Tinh chỉnh cho chế độ Mobile */
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding-top: 10px;
+    }
+    
+    .nav-item {
+        margin-bottom: 5px; /* Khoảng cách giữa các mục menu khi xổ xuống */
+    }
+
+    .navbar-nav .nav-link {
+        display: block;     /* Để nền đen dài hết chiều rộng menu trên mobile */
+        width: 100%;
+    }
+}
+
+/* Container chứa cả nút và giá */
+.product-action {
+    background-color: #eee; /* Màu nền xám nhạt tổng thể */
+    border-top: 1px solid #ddd;
+}
+
+/* Tùy chỉnh nút ADD TO CART */
+.btn-add-cart {
+    background-color: #e0e0e0;
+    color: #444;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative; /* Bắt buộc */
+    padding-left: 20px !important; /* Tăng padding để không đè chữ vào vạch đỏ */
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-add-cart::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px; /* Tăng độ dày vạch đỏ cho giống mẫu */
+    background-color: #ff0000;
+}
+
+.btn-add-cart:hover {
+    background-color: #d0d0d0;
+}
+
+/* Phần giá tiền bên phải */
+.price-tag {
+    background-color: #f8f8f8; /* Nền trắng xám rất nhạt */
+    color: #333;
+    font-size: 0.9rem;
+    min-width: 80px;
+    text-align: center;
+    border-left: 1px solid #ddd; /* Đường kẻ dọc ngăn cách */
+}
+
+/* --- Tinh chỉnh hình ảnh cho Mobile --- */
+@media (max-width: 768px) {
+    /* 1. Hình ảnh banner chính (giày xanh) */
+    .container-fluid .img-fluid {
+        max-width: 250px !important; /* Thu nhỏ giày lại để không bị quá to */
+        height: auto;
+        margin-top: 10px;
+    }
+
+    /* 2. Khoảng cách chữ bên dưới hình */
+    h2.fw-bold {
+        font-size: 1.5rem; /* Cho tiêu đề nhỏ lại một chút trên điện thoại */
+        margin-top: 15px;
+    }
+
+    /* 3. Hình ảnh sản phẩm trong Card */
+    .card-img-top {
+        max-width: 180px; /* Thu nhỏ các đôi giày bên dưới */
+        margin: 0 auto;
+    }
+
+    /* 4. Chỉnh lại lề cho container để không bị dính sát */
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
