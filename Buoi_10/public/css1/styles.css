@@ -1,0 +1,15 @@
+/* Định nghĩa class myStyle chuẩn theo yêu cầu đề bài */
+    .myStyle {
+        background-color: yellow;
+        color: red;
+        text-align: center;
+        font-weight: bold;
+        padding: 15px 0;
+        /* Padding trên/dưới 15px, trái/phải 0 */
+        font-size: 18pt;
+    }
+
+    .darkmode {
+        background: black;
+        color: white;
+    }

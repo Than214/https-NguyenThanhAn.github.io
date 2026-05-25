@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="" href="public/css/styles.css">
+    <link rel="stylesheet" href="public/js/script.js">
+</head>
+<style>
+    
+</style>
+
+<body>
+    <section>
+        <h3>Bài 1: Tính chỉ số BMI</h3>
+        <input type="number" id="weight" placeholder="Cân nặng (kg)">
+        <input type="number" id="height" placeholder="Chiều cao (m)">
+        <button id="btn-bmi">Tính BMI</button>
+        <hr>
+        <input type="password" id="password" placeholder="Nhập password">
+        <button id="btn-password">Xem password</button>
+        <hr>
+        <p id="result">This</p>
+        <hr>
+        <button id="btn-dark">Tắt đèn</button>
+        <hr>
+        <button id="btn_addList">Add list</button>
+        <ul>
+            <li>This 1</li>
+            <li>This 2</li>
+        </ul>
+
+    </section>
+    <script>
+        //khi click vao button, them 1 li <li>This 2<li> vào ul
+        //B 1:
+        const btn_addList = document.querySelector("#btn_addList")
+        const ul = document.querySelector("ul");
+        //B 2:
+        let f = 3;
+        btn_addList.addEventListener("click", ()=>{
+            ul.insertAdjacentHTML("beforeend", `<li>This ${f}</li>`)
+            f++;
+        })
+    </script>
+</body>
+
+</html>

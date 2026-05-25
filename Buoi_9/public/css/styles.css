@@ -1,0 +1,171 @@
+/* 1. Tạo hình nền có vân chéo mờ như trong ảnh */
+.custom-navbar {
+    background-color: #ffffff;
+    background-size: 4px 4px;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+/* 2. Chỉnh Icon và Text */
+.nav-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+    vertical-align: middle;
+    filter: grayscale(1); /* Làm icon tiệp màu với chữ nếu cần */
+}
+
+/* 3. Hiệu ứng chữ và gạch chân */
+.custom-navbar .nav-link {
+    font-size: 14px;
+    color: #555 !important;
+    position: relative;
+    padding: 8px 20px !important;
+    transition: all 0.3s ease;
+}
+
+/* 4. Đường gạch chân khi Active hoặc Hover */
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -2px; /* Đẩy xuống sát mép */
+    left: 20px;
+    right: 20px;
+    height: 1.5px;
+    background-color: #e5937a; /* Màu cam nhạt giống hình */
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+/* Khi Hover và khi mục đó đang Active */
+.custom-navbar .nav-link:hover, 
+.custom-navbar .nav-link.active {
+    color: #e5937a !important;
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* Tùy chỉnh riêng cho giao diện Mobile (dưới 992px) */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #fff; /* Nền trắng cho menu sổ xuống */
+        padding: 15px;
+        border: 1px solid #eee;
+        margin-top: 10px;
+    }
+
+    .custom-navbar .nav-link {
+        padding: 10px 0 !important; /* Giảm padding cho gọn */
+    }
+
+    .custom-navbar .nav-link::after {
+        left: 0; /* Gạch chân sát lề trái trên mobile */
+        right: auto;
+        width: 30px; /* Gạch chân ngắn lại cho đẹp */
+    }
+}
+
+/* Đảm bảo nút 3 gạch không có viền xanh khó chịu khi bấm */
+.navbar-toggler:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.welcome-section {
+    /* Tạo hình nền vân mờ nhẹ giống ảnh mẫu */
+    background-color: #ffffff;
+    background-image: radial-gradient(#f0f0f0 0.5px, transparent 0.5px);
+    background-size: 10px 10px;
+    border-top: 1px solid #eee;
+}
+
+.main-logo {
+    max-width: 220px; /* Chỉnh kích thước logo vừa phải */
+    margin-top: 20px;
+}
+
+/* Tiêu đề các mục nhỏ */
+.welcome-section h5 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Nội dung mô tả */
+.welcome-section p {
+    line-height: 1.6;
+    color: #777;
+}
+
+/* Responsive: Trên Mobile đẩy nội dung cách xa nhau tí */
+@media (max-width: 767.98px) {
+    .main-logo {
+        max-width: 150px;
+    }
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #082c33;
+    color: #ccc;
+}
+
+footer h5 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+footer .border-bottom {
+    border-color: rgba(255,255,255,0.2) !important;
+}
+
+footer .copyright {
+    background: #7fb24d;
+    color: #fff;
+}
+
+.food-menu-section {
+    background-color: #ffffff;
+    /* Giữ nguyên vân chéo nếu muốn đồng bộ với phần trên */
+    background-image: radial-gradient(#f0f0f0 0.5px, transparent 0.5px);
+    background-size: 10px 10px;
+}
+
+/* Khung chứa ảnh để tạo đường viền nét đứt */
+.food-img-wrapper {
+    border: 1px dashed #cccccc; /* Đường viền nét đứt màu xám */
+    padding: 10px;              /* Khoảng cách giữa viền và ảnh */
+    background-color: #fff;
+    display: inline-block;
+    width: 100%;
+}
+
+.food-img-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Tiêu đề món ăn màu cam */
+.food-item h5 {
+    color: #d36e4b; /* Màu cam nâu giống trong hình */
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/* Văn bản mô tả */
+.food-item p {
+    line-height: 1.5;
+    color: #888;
+}
+
+/* Responsive: Trên Mobile thêm khoảng cách giữa các món */
+@media (max-width: 767.98px) {
+    .food-item {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+}
